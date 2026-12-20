@@ -1,4 +1,8 @@
 (() => {
+  const dash = (window.KiwoomDash = window.KiwoomDash || {});
+  const MOCK_HOST = "https://mockapi.kiwoom.com";
+  
+  (() => {
   const MOCK_HOST = "https://mockapi.kiwoom.com";
 
   const ACCESS_CONFIGS = {
@@ -450,3 +454,21 @@
     }
   });
 })();
+
+  Object.assign(dash, {
+    MOCK_HOST,
+    tokenCacheByKey,
+    rankTableStore,
+    checkedRankKeys,
+    delay,
+    fetchTokenByRole,
+    invalidateToken,
+    parsePrice,
+    parseNetprps,
+    timeToSeconds,
+    escapeHtml,
+    runRankTask,
+    rebuildIntersectionUnionTable,
+    toggleRankFilterBox,
+    loadProgramRanks,
+  });
